@@ -32,9 +32,14 @@ npm run build
 The built site lands in `dist/`. It is fully static — no server, no database — so
 it can be dropped onto Netlify, Vercel, GitHub Pages or any static host.
 
-`netlify.toml` already carries the build command, publish directory and a
-catch-all redirect, so connecting the repository to Netlify needs no setup in
-the dashboard.
+Asset paths are relative and `vite.config.ts` sets `base: './'`, so the same
+build runs from a domain root or a sub-path.
+
+- **GitHub Pages** — `.github/workflows/deploy.yml` builds and publishes on every
+  push to `main`. Turn it on under Settings → Pages → Source → "GitHub Actions".
+- **Netlify** — `netlify.toml` carries the build command, publish directory and a
+  catch-all redirect, so connecting the repository needs no dashboard setup.
+- **Vercel** — detects Vite and needs no settings.
 
 ## Inquiry form
 

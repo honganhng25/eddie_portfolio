@@ -5,6 +5,9 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    // Relative base, so the built site runs from a domain root (Netlify, Vercel)
+    // or a sub-path (GitHub Pages serves this repo at /eddie_portfolio/).
+    base: './',
     plugins: [react(), tailwindcss()],
     resolve: {
       dedupe: ['react', 'react-dom'],

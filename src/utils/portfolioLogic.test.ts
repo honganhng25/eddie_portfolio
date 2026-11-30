@@ -28,7 +28,7 @@ test('hero assets and delay helpers match specification', () => {
   assert.equal(SOCIAL_LINKS.length, 4);
   assert.equal(
     HERO_ASSETS.bgVideo,
-    '/assets/aistudio/Blue_Dark_Blue_Gradient_Color_and_Style_Video_Background_55309357.mp4'
+    './assets/aistudio/Blue_Dark_Blue_Gradient_Color_and_Style_Video_Background_55309357.mp4'
   );
   assert.equal(getDesktopNavDelay(0), '1000ms');
   assert.equal(getDesktopSocialDelay(1), '1230ms');
@@ -38,7 +38,7 @@ test('hero assets and delay helpers match specification', () => {
 
 test('MARQUEE_IMAGES holds only local files and splits into two repeated rows', () => {
   assert.equal(MARQUEE_IMAGES.length, 8);
-  assert.ok(MARQUEE_IMAGES.every((src) => src.startsWith('/')));
+  assert.ok(MARQUEE_IMAGES.every((src) => src.startsWith('./')));
   const { row1, row2, row1Count, row2Count } =
     splitAndTripleMarqueeImages(MARQUEE_IMAGES);
   assert.equal(row1Count, 4);
@@ -75,12 +75,12 @@ test('calculateCharRange and content section datasets match specification', () =
   assert.equal(getProjectMedia(PROJECTS_DATA[2]).length, 8);
   assert.equal(
     getProjectMedia(PROJECTS_DATA[2])[1].src,
-    '/assets/projects/sidewalk-library-landing.jpg'
+    './assets/projects/sidewalk-library-landing.jpg'
   );
   assert.equal(getProjectMedia(PROJECTS_DATA[0]).length, 8);
   assert.equal(
     getProjectMedia(PROJECTS_DATA[0])[0].src,
-    '/assets/projects/ky-uc-ha-noi-walkthrough.mp4'
+    './assets/projects/ky-uc-ha-noi-walkthrough.mp4'
   );
   assert.ok(ABOUT_TEXT.includes('build unforgettable digital experiences together!'));
 });

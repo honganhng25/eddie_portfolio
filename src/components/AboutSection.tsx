@@ -23,7 +23,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onOpenContact }) => 
         className="pointer-events-none select-none absolute top-[4%] left-[1%] sm:left-[2%] md:left-[4%] z-0"
       >
         <img
-          src="/assets/about/canva-3d.png"
+          src="./assets/about/canva-3d.png"
           alt="Canva 3D icon"
           referrerPolicy="no-referrer"
           className="about-float w-[64px] sm:w-[88px] md:w-[120px] h-auto object-contain"
@@ -40,7 +40,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onOpenContact }) => 
         className="pointer-events-none select-none absolute bottom-[8%] left-[3%] sm:left-[6%] md:left-[10%] z-0"
       >
         <img
-          src="/assets/about/claude-3d.png"
+          src="./assets/about/claude-3d.png"
           alt="Claude 3D icon"
           referrerPolicy="no-referrer"
           className="about-float w-[56px] sm:w-[76px] md:w-[104px] h-auto object-contain"
@@ -57,7 +57,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onOpenContact }) => 
         className="pointer-events-none select-none absolute top-[4%] right-[1%] sm:right-[2%] md:right-[4%] z-0"
       >
         <img
-          src="/assets/about/illustrator-3d.png"
+          src="./assets/about/illustrator-3d.png"
           alt="Adobe Illustrator 3D icon"
           referrerPolicy="no-referrer"
           className="about-float w-[64px] sm:w-[88px] md:w-[120px] h-auto object-contain"
@@ -74,7 +74,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onOpenContact }) => 
         className="pointer-events-none select-none absolute bottom-[8%] right-[3%] sm:right-[6%] md:right-[10%] z-0"
       >
         <img
-          src="/assets/about/figma-3d.png"
+          src="./assets/about/figma-3d.png"
           alt="Figma 3D icon"
           referrerPolicy="no-referrer"
           className="about-float w-[56px] sm:w-[76px] md:w-[104px] h-auto object-contain"
