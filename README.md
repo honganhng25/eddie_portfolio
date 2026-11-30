@@ -19,7 +19,7 @@ Tailwind CSS and animated with Motion.
 **Prerequisite:** Node.js
 
 ```bash
-npm install --legacy-peer-deps
+npm install
 npm run dev
 ```
 

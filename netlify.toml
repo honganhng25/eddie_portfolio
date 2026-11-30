@@ -1,0 +1,10 @@
+# Netlify picks these up automatically, so the site needs no setup in the dashboard.
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Serve index.html for any path, so deep links and the #contact anchor work.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
