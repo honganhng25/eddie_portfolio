@@ -23,9 +23,6 @@ npm install
 npm run dev
 ```
 
-`--legacy-peer-deps` is needed because `package.json` pins `esbuild ^0.25` while
-Vite 8 asks for `^0.27`.
-
 ## Build
 
 ```bash
@@ -34,6 +31,10 @@ npm run build
 
 The built site lands in `dist/`. It is fully static — no server, no database — so
 it can be dropped onto Netlify, Vercel, GitHub Pages or any static host.
+
+`netlify.toml` already carries the build command, publish directory and a
+catch-all redirect, so connecting the repository to Netlify needs no setup in
+the dashboard.
 
 ## Inquiry form
 
